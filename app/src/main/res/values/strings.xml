@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AdBlocker</string>
+    <string name="status_active">Bloqueo activo — protegiendo todas las apps</string>
+    <string name="status_inactive">Bloqueo inactivo</string>
+    <string name="toggle_vpn">Activar bloqueo de anuncios</string>
+    <string name="blocked_today">Anuncios bloqueados hoy: %1$d</string>
+    <string name="domains_in_list">Dominios en la lista: %1$d</string>
+</resources>
